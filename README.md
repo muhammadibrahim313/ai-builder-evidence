@@ -4,7 +4,7 @@
 
 ## Hackathons
 
-I entered 50+ hackathons during my bachelor's degree and count seven hackathon wins across events and award categories. I usually led the backend and machine-learning work. The results below show the individual awards and placements.
+I entered 50+ hackathons during my bachelor's degree and count seven hackathon wins across events and award categories. I usually led the backend and machine-learning work. The table records selected placements, a category award and a finalist result. I also entered about ten coding contests.
 
 | Event | Result | Record |
 | --- | --- | --- |
@@ -18,13 +18,13 @@ I entered 50+ hackathons during my bachelor's degree and count seven hackathon w
 
 **Projects and teammates**
 
-- [Humans to Mars submission](https://lablab.ai/event/aistronauts-space-agents-on-a-mission/default/humans-to-mars) and [code and team credits](https://github.com/muhammadibrahim313/Humans-to-Mars). I built alongside [Ubaid Ullah](https://www.linkedin.com/in/ubaid-ullah24/) on systems engineering and [Tayyab Hussain](https://www.linkedin.com/in/tayyab-hussain-72b972267/) on data analytics.
+- [February 2025 organizer recap](https://lablab.build/ai-hackathons/aistronauts-space-agents-on-a-mission), [Humans to Mars submission](https://lablab.ai/event/aistronauts-space-agents-on-a-mission/default/humans-to-mars) and [code and team credits](https://github.com/muhammadibrahim313/Humans-to-Mars). I built alongside [Ubaid Ullah](https://www.linkedin.com/in/ubaid-ullah24/) on systems engineering and [Tayyab Hussain](https://www.linkedin.com/in/tayyab-hussain-72b972267/) on data analytics.
 - [Legal Buddy](https://devpost.com/software/legal-buddy) shows another AI application I worked on. More submissions are on [LabLab](https://lablab.build/u/@qasmi92) and [Devpost](https://devpost.com/oppoibrahim23).
 - Competitive programming records include [UC Berkeley CALICO, Bronze Tier](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/certificate_calcio_fall_24.jfif) and [MIT Winter Informatics, 65th place](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/mit_infornatics.jfif).
 
 ## Kaggle
 
-At 19, I became a Grandmaster in Notebooks, Datasets and Discussions. I documented the milestone as Pakistan’s youngest three-category Grandmaster. I also earned Competitions Expert and later reached global #1 in Datasets.
+At 19, I became a Grandmaster in Notebooks, Datasets and Discussions. I documented the milestone as Pakistan’s youngest three-category Grandmaster. I also earned Competitions Expert and later reached global #1 in Datasets. I estimate that I entered around 50 Kaggle competitions.
 
 - [My original Kaggle announcement](https://www.kaggle.com/discussions/accomplishments/508247) and [ranking image](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/kagglegm.jfif).
 - [My June 2026 LinkedIn post](https://www.linkedin.com/posts/ibrahimqasmi313_rank-1-globally-on-kaggle-i-am-a-youngest-activity-7468230944433340419-kPrz) records the separate Datasets, Notebooks and Competitions rankings.
