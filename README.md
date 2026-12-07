@@ -41,7 +41,7 @@ At 19, I became a Grandmaster in Notebooks, Datasets and Discussions. I document
 
 ## Mentorship
 
-Topmate featured me on a billboard in Times Square, New York, in 2025. I have spent more than 1,000 hours teaching and mentoring across one-to-one sessions, workshops and community programs, by my own estimate.
+Topmate featured me on a billboard in Times Square, New York, on August 24, 2025. I have spent more than 1,000 hours teaching and mentoring across one-to-one sessions, workshops and community programs, by my own estimate.
 
 - [Times Square billboard photograph](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/newyork.jpg).
 - [Topmate profile and firsthand testimonials](https://topmate.io/ibrahim_qasmi). Learners describe their experience in their own words.
