@@ -1,15 +1,23 @@
 # Muhammad Ibrahim Qasmi | Selected achievements
 
-[Hackathons](#hackathons) · [Kaggle](#kaggle) · [Mentorship](#mentorship) · [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/)
+[All hackathons](hackathons.md) · [All projects](projects.md) · [Teaching and judging](teaching-and-judging.md) · [Kaggle](https://kaggle.ibrahimqasmi.com/) · [Research](https://research.ibrahimqasmi.com/) · [LinkedIn](https://www.linkedin.com/in/ibrahimqasmi313/)
+
+This page is the short version. Every line in the three lists links its proof.
+
+| List | What is in it |
+| --- | --- |
+| [Hackathons and contests](hackathons.md) | What I entered, the result, what we built and the certificate |
+| [Projects](projects.md) | Everything I built, with code and demos |
+| [Teaching, judging and talks](teaching-and-judging.md) | Courses, judging and talks, with certificates |
 
 ## Hackathons
 
-I entered 50+ hackathons during my bachelor's degree and count seven hackathon wins across events and award categories. I usually led the backend and machine-learning work. The table records selected placements, a category award and a finalist result. I also entered about ten coding contests.
+I entered 50+ hackathons and competitions during my bachelor's degree and count seven hackathon wins across events and award categories. I usually led the backend and machine-learning work. The table records selected placements, a category award and a finalist result. I also entered about ten coding contests.
 
 | Event | Result | Record |
 | --- | --- | --- |
 | Cursor × Replit Hackathon | First place | [Award record](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/hackathon_gold.jfif) |
-| ULEFUSA Generative AI Training Hackathon | First place | [Award record](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/national_hack_1.jfif) |
+| ULEFUSA Generative AI Training Hackathon | First at ULEFUSA, second overall | [Award record](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/national_hack_1.jfif) |
 | AIstronauts: Space Agents on a Mission | Second place (silver), Humans to Mars | [Award record](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/ai_astronat_hack.jfif) |
 | WordSprint Hackathon | Second place | [Award record](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/wordsprint_hackathon.jfif) |
 | Women's Health Hackathon | Second place | [Award record](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/womens_health.jfif) |
@@ -18,7 +26,7 @@ I entered 50+ hackathons during my bachelor's degree and count seven hackathon w
 
 **Projects and teammates**
 
-- [February 2025 organizer recap](https://lablab.build/ai-hackathons/aistronauts-space-agents-on-a-mission), [Humans to Mars submission](https://lablab.ai/event/aistronauts-space-agents-on-a-mission/default/humans-to-mars) and [code and team credits](https://github.com/muhammadibrahim313/Humans-to-Mars). I built alongside [Ubaid Ullah](https://www.linkedin.com/in/ubaid-ullah24/) on systems engineering and [Tayyab Hussain](https://www.linkedin.com/in/tayyab-hussain-72b972267/) on data analytics.
+- [February 2025 organizer recap](https://lablab.build/ai-hackathons/aistronauts-space-agents-on-a-mission), [Humans to Mars submission](https://lablab.build/ai-hackathons/aistronauts-space-agents-on-a-mission/default/humans-to-mars) and [code and team credits](https://github.com/muhammadibrahim313/Humans-to-Mars). I built alongside [Ubaid Ullah](https://www.linkedin.com/in/ubaid-ullah24/) on systems engineering and [Tayyab Hussain](https://www.linkedin.com/in/tayyab-hussain-72b972267/) on data analytics.
 - [Legal Buddy](https://devpost.com/software/legal-buddy) shows another AI application I worked on. More submissions are on [LabLab](https://lablab.build/u/@qasmi92) and [Devpost](https://devpost.com/oppoibrahim23).
 - Competitive programming records include [UC Berkeley CALICO, Bronze Tier](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/certificate_calcio_fall_24.jfif) and [MIT Winter Informatics, 65th place](https://github.com/muhammadibrahim313/ibrahim-qasmi/blob/2dac3045bc80641d45791152022c6ee0843b2171/src/assets/mit_infornatics.jfif).
 
