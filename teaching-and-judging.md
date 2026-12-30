@@ -19,7 +19,7 @@ The classes themselves, with recordings, slides and code, are in [teaching-sessi
 | Information Technology University | Guest talks on AI agents, with IEEE Women in Engineering and Women in STEM Pakistan | 2025 | [Certificate](https://research.ibrahimqasmi.com/assets/proof-itu.jpg) |
 | DataKind | Volunteer data scientist, financial inclusion | 2025 | [Certificate](https://research.ibrahimqasmi.com/assets/proof-datakind.jpg) · [Page](https://www.datakind.org/) |
 | iCodeGuru | Trainer and moderator for 500+ students | 2024 to 2025 | [Page](https://icode.guru/) · [Python](https://github.com/muhammadibrahim313/Python-Deep-Dive-Course) · [Data science](https://github.com/muhammadibrahim313/Start-Your-Data-Science-Journey) · [Algorithms](https://github.com/muhammadibrahim313/Learn-Data-Structures-and-Algorithms-from-Scratch) · [Generative AI](https://github.com/muhammadibrahim313/genai-cohort-labs) |
-| IELTS for scholarships | Trainer in a five-week evening course | 2026 | [Page](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) |
+| IELTS for scholarships | Trainer in a five-week evening course of iCodeGuru | 2026 | [Page](https://docs.google.com/spreadsheets/d/1yBLoG2HLaSK4049EbX3NKPrGURE1-tEoZ5X8R9HyLcg/edit?gid=1295405553#gid=1295405553) |
 | Data Seekho | Keynote speaker at Data Fest 2024, and a webinar on learning through Kaggle | 2024 and 2025 | [Letter](https://research.ibrahimqasmi.com/assets/proof-data-seekho.jpg) · [Page](https://dataseekho.com/) · [How to master Kaggle](https://www.youtube.com/watch?v=gAiWzB0RuLs) |
 
 One-to-one mentoring: [Topmate](https://topmate.io/ibrahim_qasmi), with reviews in the learners' own words.
