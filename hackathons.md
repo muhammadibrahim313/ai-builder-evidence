@@ -81,4 +81,4 @@ All 71 competitions, with the leaderboards: [kaggle.ibrahimqasmi.com/competition
 | Harvard CS50x Puzzle Day | 2025 and 2026 | [Certificate](https://research.ibrahimqasmi.com/assets/proof-8.jpg) · [Check it](https://cs50.harvard.edu/certificates/e9f7c238-bbd4-4277-94fe-a6b30836cc7f) |
 | Meta Hacker Cup | Round 2 in 2024, Round 1 in 2025 | [Certificate](https://research.ibrahimqasmi.com/assets/proof-9.jpg) |
 | MIT Winter Informatics | 65th, with team BeTa Degree | [Certificate](https://research.ibrahimqasmi.com/assets/proof-10.jpg) |
-| Advent of Code 2024 | 2nd in Pakistan | [Certificate](https://research.ibrahimqasmi.com/assets/proof-11.jpg) |
+| Advent of Code 2024 | 22nd in the world, 2nd in Pakistan ([official leaderboard](https://adventofcode.com/2024/leaderboard)) | [Certificate](https://research.ibrahimqasmi.com/assets/proof-11.jpg) |
