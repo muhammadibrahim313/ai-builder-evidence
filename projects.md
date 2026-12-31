@@ -26,7 +26,7 @@ What I built, alone or with a team, with the code and a demo where there is one.
 | Pulse & Prism | Turns a few words into a video: it writes a poem, reads it aloud and makes the pictures. |  | [Demo](https://aria-and-allegro-hack.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/aria-and-allegro-hackathon) |
 | Aurora AI | A tool for finding B2B sales leads. | 2025 | [Demo](https://aurora-ai-psi.vercel.app/) · [Code](https://github.com/muhammadibrahim313/aurora-ai) |
 | TechFlow AI | Shopping on WhatsApp by voice note, in your own language. This demo shows the idea. | 2025 | [Code](https://github.com/muhammadibrahim313/Tech-Flow-ai) |
-| Global Buyer Scout | A tool for identifying potential buyers in international markets. | 2025 | [Code](https://github.com/muhammadibrahim313/Global_Buyer_Scout) |
+| Global Buyer Scout | A tool for identifying potential buyers in international markets. | 2025 | [Code](https://github.com/muhammadibrahim313/global-buyer-scout) |
 
 ## All the others
 
@@ -48,7 +48,7 @@ What I built, alone or with a team, with the code and a demo where there is one.
 | Network Log Translator | A tool that explains network logs in plain language. | 2025 | [Demo](https://network-log-translator-1.streamlit.app/) · [Code](https://github.com/muhammadibrahim313/Network-Log-Translator) |
 | SPOT Connect | Time-series analysis for anticipating network outages. | 2025 | [Demo](https://spotconnect-two.vercel.app/) · [Code](https://github.com/muhammadibrahim313/SPOT-CONNECT) |
 | NemoTron Fine-tuning | A fine-tuning project using NVIDIA NeMo. | 2025 | [Code](https://github.com/muhammadibrahim313/Nvidia-ODSC-Hackathon) |
-| Clinic Que | Patients join the queue of a free clinic by text message, and see their place in it. | 2025 | [Code](https://github.com/muhammadibrahim313/Clinic_Que) |
+| Clinic Que | Patients join the queue of a free clinic by text message, and see their place in it. | 2025 | [Code](https://github.com/muhammadibrahim313/clinic-queue) |
 | VibeArchitect CLI | Writes code from your voice. You approve each step with a gesture. | 2025 | [Code](https://github.com/HassanMehmood413/VibeArchitect-CLI) |
 | AutoShip | Moves products from Amazon to eBay in one click. | 2025 | [Demo](https://auto-ship-frontend.vercel.app/) · [Code](https://github.com/HassanMehmood413/AutoShip) |
-| Agent Force | Type a question. A team of AI agents researches it, and one of them writes the report. | 2025 | [Code](https://github.com/muhammadibrahim313/Agent-Force-) |
+| Agent Force | Type a question. A team of AI agents researches it, and one of them writes the report. | 2025 | [Code](https://github.com/muhammadibrahim313/agent-force-multi-agent) |
