@@ -71,7 +71,7 @@ All 71 competitions, with the leaderboards: [kaggle.ibrahimqasmi.com/competition
 | Challenge | Result | Proof |
 | --- | --- | --- |
 | Solafune Award, US$1,000 | For a write-up on predicting rain from satellites | [Source](https://community.solafune.com/competitions/f87811b8-1964-4f4b-84b3-6fddd67ec4b1?menu=discussion&topicId=70544ec9-0e55-4bea-8f0c-078e5f49d845) |
-| AI for Children, CVPR 2026 | 2nd in gait scoring and 4th overall, of the 7 teams in the final evaluation | [Source](https://arxiv.org/abs/2608.00356) |
+| AI for Children, CVPR 2026 | 2nd in gait scoring and 4th overall, of the 7 teams in the final evaluation. Report accepted at the workshop, and invited as a contributor | [Source](https://arxiv.org/abs/2608.00356) · [Workshop](https://www.linkedin.com/feed/update/urn:li:ugcPost:7468521200521203713/) |
 
 ## Coding contests
 
